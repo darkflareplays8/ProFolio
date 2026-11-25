@@ -13,12 +13,12 @@ export const metadata: Metadata = pageMetadata({
 export default function ProjectsPage() {
   return (
     <div className="max-w-3xl mx-auto px-6 md:px-10 py-16">
-      <h1 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">
-        Things I&apos;ve built
+      <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-4">
+        Projects
       </h1>
       <p className="text-ink-dim max-w-md mb-10 leading-relaxed">
         Fabric mods, Paper plugins, and a handful of small Cloudflare-native
-        tools. Click into any of these for the full write-up.
+        tools. Open any of them for the full write-up.
       </p>
       <div className="flex flex-col">
         {projects.map((project) => (

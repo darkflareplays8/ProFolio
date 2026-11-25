@@ -7,7 +7,7 @@ import SiteFooter from "@/components/SiteFooter";
 const body = Space_Grotesk({
   variable: "--font-body",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
 });
 
 const mono = JetBrains_Mono({

@@ -26,7 +26,7 @@ export default function SiteHeader() {
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="font-mono text-sm text-ink hover:text-amber transition-colors"
+          className="font-mono text-sm text-ink transition-colors"
         >
           proflare<span className="text-orange">.</span>dev
         </Link>
@@ -47,7 +47,7 @@ export default function SiteHeader() {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden lg:inline text-ink-faint hover:text-orange transition-colors"
+              className="hidden lg:inline text-ink-faint hover:text-ink transition-colors"
             >
               {link.label}
             </a>
@@ -97,7 +97,7 @@ export default function SiteHeader() {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm text-ink-faint hover:text-orange py-2.5 transition-colors"
+                className="text-sm text-ink-faint hover:text-ink py-2.5 transition-colors"
               >
                 {link.label}
               </a>

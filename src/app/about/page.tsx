@@ -27,8 +27,8 @@ const focus = [
 export default function AboutPage() {
   return (
     <div className="max-w-2xl mx-auto px-6 md:px-10 py-16">
-      <h1 className="text-2xl md:text-3xl font-semibold tracking-tight mb-6">
-        Hey, I&apos;m ProFlare.
+      <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-6">
+        About
       </h1>
       <p className="text-ink-dim leading-relaxed mb-4 max-w-md">
         I&apos;m a developer working under the brand{" "}

@@ -51,7 +51,7 @@ export default async function ProjectPage({
         ../projects
       </Link>
 
-      <h1 className="text-2xl md:text-3xl font-semibold tracking-tight mb-3">
+      <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-3">
         {project.name}
       </h1>
       <p className="text-ink-dim leading-relaxed mb-6 max-w-md">
@@ -65,7 +65,7 @@ export default async function ProjectPage({
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-orange hover:text-amber underline decoration-orange/30 underline-offset-4 transition-colors"
+              className="text-orange hover:text-ink underline decoration-orange/30 underline-offset-4 transition-colors"
             >
               {link.label}
             </a>
@@ -101,7 +101,7 @@ export default async function ProjectPage({
             {project.changelog.map((entry) => (
               <div key={entry.version}>
                 <p className="font-mono text-xs mb-2">
-                  <span className="text-amber">{entry.version}</span>
+                  <span className="font-mono text-ink-dim">{entry.version}</span>
                   <span className="text-ink-faint"> — {entry.date}</span>
                 </p>
                 <ul className="space-y-1 pl-4">

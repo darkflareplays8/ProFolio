@@ -25,7 +25,7 @@ export default async function BlogPage() {
 
   return (
     <div className="max-w-3xl mx-auto px-6 md:px-10 py-16">
-      <h1 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">
+      <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-4">
         Blog
       </h1>
       <p className="text-ink-dim max-w-md mb-10 leading-relaxed">
@@ -42,7 +42,7 @@ export default async function BlogPage() {
               href={`/blog/${post.slug}`}
               className="group block rounded-lg p-4 mb-3 border border-line-strong border-l-[3px] border-l-orange bg-bg-raised/30 transition-colors md:grid md:grid-cols-[1fr_auto] md:items-baseline md:gap-x-6 md:gap-y-1 md:rounded-none md:p-0 md:py-4 md:pl-4 md:mb-0 md:border-0 md:border-l-2 md:border-l-line-strong md:-ml-4 md:bg-transparent hover:border-orange md:hover:border-l-orange md:hover:bg-bg-raised"
             >
-              <p className="font-medium text-ink group-hover:text-amber transition-colors">
+              <p className="font-medium text-ink">
                 {post.title}
               </p>
               <p className="font-mono text-xs text-ink-faint mt-1 md:mt-0 md:whitespace-nowrap">

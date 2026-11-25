@@ -20,7 +20,7 @@ export default function SiteFooter() {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-orange transition-colors"
+                className="hover:text-ink transition-colors"
               >
                 {link.label}
               </a>

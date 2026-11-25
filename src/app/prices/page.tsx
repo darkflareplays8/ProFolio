@@ -37,7 +37,7 @@ const tiers = [
 export default function PricesPage() {
   return (
     <div className="max-w-2xl mx-auto px-6 md:px-10 py-16">
-      <h1 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">
+      <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-4">
         Prices
       </h1>
       <p className="text-ink-dim leading-relaxed mb-2 max-w-md">

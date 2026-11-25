@@ -35,7 +35,7 @@ export default async function AdminPage({
         )}
         <a
           href="/api/auth/login"
-          className="inline-block text-sm font-medium px-5 py-2.5 rounded-md bg-orange text-bg hover:bg-amber transition-colors"
+          className="inline-block text-sm font-medium px-5 py-3 rounded-lg bg-orange text-bg hover:bg-orange/90 transition-colors"
         >
           Login with Discord
         </a>
@@ -54,7 +54,7 @@ export default async function AdminPage({
         <div className="flex items-center gap-4">
           <Link
             href="/admin/new"
-            className="text-sm font-medium px-4 py-2 rounded-md bg-orange text-bg hover:bg-amber transition-colors"
+            className="text-sm font-medium px-4 py-2 rounded-md bg-orange text-bg hover:bg-orange/90 transition-colors"
           >
             New post
           </Link>

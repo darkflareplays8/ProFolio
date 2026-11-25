@@ -7,16 +7,18 @@
   --line-strong: rgba(247, 237, 227, 0.18);
   --ink: #f7ede3;
   --ink-dim: rgba(247, 237, 227, 0.5);
-  --ink-faint: rgba(247, 237, 227, 0.28);
+  --ink-faint: #8a7d72;
+  --bg-hover: #14100c;
+  --positive: #4cc38a;
 
-  --red: #ff2d00;
   --orange: #ff7a00;
-  --amber: #ffb300;
+  --red: #e5484d;
 }
 
 @theme inline {
   --color-bg: var(--bg);
   --color-bg-raised: var(--bg-raised);
+  --color-bg-hover: var(--bg-hover);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
   --color-ink: var(--ink);
@@ -25,7 +27,7 @@
 
   --color-red: var(--red);
   --color-orange: var(--orange);
-  --color-amber: var(--amber);
+  --color-positive: var(--positive);
 
   --font-body: var(--font-body);
   --font-mono: var(--font-mono);
@@ -78,7 +80,7 @@ body {
 .prose-content h1,
 .prose-content h2,
 .prose-content h3 {
-  font-weight: 600;
+  font-weight: 500;
   color: var(--ink);
   margin-top: 2em;
   margin-bottom: 0.6em;
@@ -93,7 +95,7 @@ body {
   text-decoration-color: rgba(255, 122, 0, 0.3);
   text-underline-offset: 3px;
 }
-.prose-content a:hover { color: var(--amber); }
+.prose-content a:hover { color: var(--ink); }
 .prose-content ul,
 .prose-content ol {
   margin: 1em 0 1.1em 1.25em;

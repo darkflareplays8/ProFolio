@@ -55,7 +55,7 @@ export default async function BlogPostPage({
         ../blog
       </Link>
 
-      <h1 className="text-2xl md:text-3xl font-semibold tracking-tight mb-3">
+      <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-3">
         {post.title}
       </h1>
 

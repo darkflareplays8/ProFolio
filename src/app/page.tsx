@@ -39,7 +39,7 @@ export default async function Home() {
             height={44}
             className="rounded-md border border-line-strong"
           />
-          <h1 className="text-3xl md:text-4xl font-semibold tracking-tight text-ink">
+          <h1 className="text-3xl md:text-4xl font-medium tracking-tight text-ink">
             ProFlare
           </h1>
         </div>
@@ -64,13 +64,13 @@ export default async function Home() {
         <div className="flex flex-wrap gap-3 mt-8">
           <Link
             href="/projects"
-            className="text-sm font-medium px-5 py-2.5 rounded-md bg-orange text-bg hover:bg-amber transition-colors"
+            className="text-sm font-medium px-5 py-3 rounded-lg bg-orange text-bg hover:bg-orange/90 transition-colors"
           >
             Browse projects
           </Link>
           <Link
             href="/contact"
-            className="text-sm font-medium px-5 py-2.5 rounded-md border border-line-strong text-ink hover:border-orange/50 hover:text-orange transition-colors"
+            className="text-sm font-medium px-5 py-3 rounded-lg border border-line-strong text-ink hover:bg-bg-hover transition-colors"
           >
             Get in touch
           </Link>
@@ -86,9 +86,9 @@ export default async function Home() {
         </div>
         <Link
           href="/projects"
-          className="inline-block mt-6 text-sm text-ink-dim hover:text-orange transition-colors"
+          className="inline-block mt-6 text-sm text-ink-dim hover:text-ink transition-colors"
         >
-          all projects
+          All projects
         </Link>
       </section>
     </div>

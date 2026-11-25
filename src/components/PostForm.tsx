@@ -165,7 +165,7 @@ export default function PostForm({ post }: { post?: Post }) {
         <button
           type="submit"
           disabled={saving}
-          className="text-sm font-medium px-5 py-2.5 rounded-md bg-orange text-bg hover:bg-amber transition-colors disabled:opacity-50"
+          className="text-sm font-medium px-5 py-2.5 rounded-md bg-orange text-bg hover:bg-orange/90 transition-colors disabled:opacity-50"
         >
           {saving ? "Saving..." : "Save"}
         </button>

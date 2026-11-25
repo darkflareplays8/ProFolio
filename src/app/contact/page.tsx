@@ -25,8 +25,8 @@ export default async function ContactPage() {
 
   return (
     <div className="max-w-2xl mx-auto px-6 md:px-10 py-16">
-      <h1 className="text-2xl md:text-3xl font-semibold tracking-tight mb-6">
-        Let&apos;s talk.
+      <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-6">
+        Contact
       </h1>
       <p className="text-ink-dim leading-relaxed mb-12 max-w-md">
         Open to freelance work and collaborations. Reach out through
@@ -37,7 +37,7 @@ export default async function ContactPage() {
         href={DISCORD_INVITE}
         target="_blank"
         rel="noopener noreferrer"
-        className="group flex items-center gap-4 rounded-lg border border-line-strong p-4 mb-4 hover:border-orange/50 hover:bg-bg-raised transition-colors"
+        className="group flex items-center gap-4 rounded-xl border border-line-strong p-4 mb-4 hover:bg-bg-hover transition-colors"
       >
         {discord?.iconUrl ? (
           <Image
@@ -54,7 +54,7 @@ export default async function ContactPage() {
           </div>
         )}
         <div className="flex-1 min-w-0">
-          <h2 className="font-medium text-ink group-hover:text-amber transition-colors truncate">
+          <h2 className="font-medium text-ink truncate">
             {discord?.name ?? "ProFlare Studios"}
           </h2>
           <p className="text-sm text-ink-dim">
@@ -65,7 +65,7 @@ export default async function ContactPage() {
           <div className="hidden sm:flex flex-col items-end gap-1 shrink-0 font-mono text-xs">
             {discord.onlineCount !== null && (
               <span className="flex items-center gap-1.5 text-ink-dim">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                <span className="w-1.5 h-1.5 rounded-full bg-positive" />
                 {discord.onlineCount} online
               </span>
             )}
@@ -85,13 +85,13 @@ export default async function ContactPage() {
             href={channel.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="group py-5 border-t border-line first:border-t-0 hover:bg-bg-raised transition-colors -mx-4 px-4"
+            className="group py-5 border-t border-line first:border-t-0 hover:bg-bg-hover transition-colors -mx-4 px-4"
           >
             <div className="flex items-baseline justify-between mb-1">
-              <h2 className="font-medium text-ink group-hover:text-amber transition-colors">
+              <h2 className="font-medium text-ink">
                 {channel.label}
               </h2>
-              <span className="font-mono text-xs text-orange">
+              <span className="font-mono text-xs text-ink-dim">
                 {channel.value}
               </span>
             </div>

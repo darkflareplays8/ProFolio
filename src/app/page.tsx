@@ -32,13 +32,18 @@ export default async function Home() {
     <div className="max-w-3xl mx-auto px-6 md:px-10">
       <section className="pt-16 pb-14">
         <div className="flex items-center gap-4 mb-6">
+          <div
+            className="rounded-md border border-line-strong overflow-hidden"
+            style={{ background: "linear-gradient(135deg, #3a3f46 0%, #1c1f24 100%)" }}
+          >
           <Image
             src="/icons/icon.png"
             alt="ProFlare"
             width={44}
             height={44}
-            className="rounded-md border border-line-strong"
+            className="block"
           />
+          </div>
           <h1 className="text-3xl md:text-4xl font-medium tracking-tight text-ink">
             ProFlare
           </h1>

@@ -82,8 +82,6 @@ export default async function Home() {
         </div>
       </section>
 
-      <Image src="/icons/proflare-banner.gif" alt="ProFlare.dev: Minecraft mods, NPM packages, quality code" width={1200} height={400} unoptimized className="w-full h-auto rounded-lg border border-line mb-14" />
-
       <section className="pb-24">
         <h2 className="text-sm font-medium text-ink-dim mb-4">Featured</h2>
         <div className="flex flex-col">

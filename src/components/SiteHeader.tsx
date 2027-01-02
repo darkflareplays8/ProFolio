@@ -14,7 +14,6 @@ const navLinks = [
 
 const externalLinks = [
   { label: "Docs", href: "https://docs.proflare.dev" },
-  { label: "More Links", href: "https://links.proflare.dev" },
 ];
 
 export default function SiteHeader() {
@@ -58,7 +57,7 @@ export default function SiteHeader() {
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
-          className="md:hidden flex flex-col justify-center items-center gap-[5px] w-6 h-8 -mr-2"
+          className="md:hidden flex flex-col justify-center items-center gap-[5px] w-11 h-11 -mr-4"
         >
           <span
             className={`block h-px w-5 bg-ink transition-transform ${

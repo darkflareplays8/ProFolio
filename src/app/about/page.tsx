@@ -69,7 +69,7 @@ export default function AboutPage() {
         href="https://github.com/darkflareplays8"
         target="_blank"
         rel="noopener noreferrer"
-        className="block rounded-lg border border-line-strong overflow-hidden hover:border-orange/40 transition-colors"
+        className="block rounded-xl border border-line-strong overflow-hidden hover:border-orange/40 transition-colors"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img

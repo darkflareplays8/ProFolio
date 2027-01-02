@@ -40,7 +40,7 @@ export default async function BlogPage() {
             <Link
               key={post.id}
               href={`/blog/${post.slug}`}
-              className="group block rounded-lg p-4 mb-3 border border-line-strong border-l-[3px] border-l-orange bg-bg-raised/30 transition-colors md:grid md:grid-cols-[1fr_auto] md:items-baseline md:gap-x-6 md:gap-y-1 md:rounded-none md:p-0 md:py-4 md:pl-4 md:mb-0 md:border-0 md:border-l-2 md:border-l-line-strong md:-ml-4 md:bg-transparent hover:border-orange md:hover:border-l-orange md:hover:bg-bg-raised"
+              className="group block rounded-xl p-4 mb-3 border border-line-strong border-l-[3px] border-l-orange bg-bg-raised/30 transition-colors md:grid md:grid-cols-[1fr_auto] md:items-baseline md:gap-x-6 md:gap-y-1 md:rounded-none md:p-0 md:py-4 md:pl-4 md:mb-0 md:border-0 md:border-l-2 md:border-l-line-strong md:-ml-4 md:bg-transparent hover:border-orange md:hover:border-l-orange md:hover:bg-bg-raised"
             >
               <p className="font-medium text-ink">
                 {post.title}

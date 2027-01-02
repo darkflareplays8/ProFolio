@@ -30,32 +30,29 @@ export default async function Home() {
 
   return (
     <div className="max-w-3xl mx-auto px-6 md:px-10">
-      <section className="pt-16 pb-14">
+      <section className="pt-12 pb-10">
         <div className="flex items-center gap-4 mb-6">
-          <div
-            className="rounded-md border border-line-strong overflow-hidden"
-            style={{ background: "linear-gradient(135deg, #3a3f46 0%, #1c1f24 100%)" }}
-          >
-          <Image
-            src="/icons/icon.png"
-            alt="ProFlare"
-            width={44}
-            height={44}
-            className="block"
-          />
+          <div className="w-11 h-11 rounded-md border border-line-strong bg-bg-raised overflow-hidden">
+            <Image
+              src="/icons/icon.png"
+              alt="ProFlare"
+              width={44}
+              height={44}
+              className="block"
+            />
           </div>
           <h1 className="text-3xl md:text-4xl font-medium tracking-tight text-ink">
             ProFlare
           </h1>
         </div>
 
-        <p className="text-lg text-ink-dim leading-relaxed max-w-md mb-10">
+        <p className="text-lg text-ink-dim leading-relaxed max-w-md mb-8">
           I build Fabric mods, Paper plugins, and small Cloudflare-native
-          tools — most of it started as something I needed for my own
-          servers and ended up worth sharing.
+          tools — most started as things I needed for my own servers, then
+          worth sharing on their own.
         </p>
 
-        <dl className="grid grid-cols-2 sm:flex sm:flex-wrap gap-x-8 gap-y-3 border-y border-line py-5">
+        <dl className="grid grid-cols-2 sm:flex sm:flex-wrap gap-x-8 gap-y-3 border-y border-line py-4">
           {stats.map((stat) => (
             <div key={stat.label} className="flex flex-col sm:flex-row sm:items-baseline gap-0.5 sm:gap-2">
               <dt className="font-mono text-xs text-ink-faint">
@@ -65,36 +62,33 @@ export default async function Home() {
             </div>
           ))}
         </dl>
+      </section>
 
-        <div className="flex flex-wrap gap-3 mt-8">
+      <section className="pb-20">
+        <h2 className="text-sm font-medium text-ink-dim mb-4">Featured</h2>
+        <div className="flex flex-col">
+          {featured.map((project) => (
+            <ProjectCard
+              key={project.slug}
+              project={project}
+              highlight={project.stats?.[0]?.label === "Downloads"}
+            />
+          ))}
+        </div>
+        <div className="mt-10 flex items-center gap-6 font-mono text-xs">
           <Link
             href="/projects"
-            className="text-sm font-medium px-5 py-3 rounded-lg bg-orange text-bg hover:bg-orange/90 transition-colors"
+            className="text-ink-dim hover:text-ink transition-colors"
           >
-            Browse projects
+            All projects →
           </Link>
           <Link
             href="/contact"
-            className="text-sm font-medium px-5 py-3 rounded-lg border border-line-strong text-ink hover:bg-bg-hover transition-colors"
+            className="text-ink-faint hover:text-ink transition-colors"
           >
             Get in touch
           </Link>
         </div>
-      </section>
-
-      <section className="pb-24">
-        <h2 className="text-sm font-medium text-ink-dim mb-4">Featured</h2>
-        <div className="flex flex-col">
-          {featured.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
-          ))}
-        </div>
-        <Link
-          href="/projects"
-          className="inline-block mt-6 text-sm text-ink-dim hover:text-ink transition-colors"
-        >
-          All projects
-        </Link>
       </section>
     </div>
   );

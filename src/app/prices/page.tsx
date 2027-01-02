@@ -40,12 +40,9 @@ export default function PricesPage() {
       <h1 className="text-2xl md:text-3xl font-medium tracking-tight mb-4">
         Prices
       </h1>
-      <p className="text-ink-dim leading-relaxed mb-2 max-w-md">
+      <p className="text-ink-dim leading-relaxed mb-12 max-w-md">
         Rough pricing for commission work. Actual cost depends on scope and
         complexity.
-      </p>
-      <p className="text-ink-dim leading-relaxed mb-12 max-w-md">
-        Commission slots can only be seen on my Discord profile.
       </p>
 
       <div className="flex flex-col gap-10">
@@ -73,7 +70,8 @@ export default function PricesPage() {
 
       <p className="text-sm text-ink-dim leading-relaxed mt-14 pt-8 border-t border-line">
         Any further projects or higher requirements can be negotiated in the
-        Discord server or DMs.
+        Discord server or DMs. Open commission slots are listed on my Discord
+        profile.
       </p>
     </div>
   );
